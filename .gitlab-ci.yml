@@ -8,7 +8,7 @@ check:
   stage: check
   script:
     - npm ci
-    - npx playwright install --with-deps chromium
+    - npx playwright install chromium
     - npm run checks
     - npm run cover
     - npm run build
