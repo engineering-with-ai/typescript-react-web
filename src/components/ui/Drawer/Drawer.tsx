@@ -98,7 +98,7 @@ export function Drawer({ open, onClose }: DrawerProps): ReactElement | null {
               <TouchableOpacity
                 key={item.name}
                 onPress={() => {
-                  navigation.navigate(item.name);
+                  navigation.navigate(item.name, undefined, { pop: true });
                   onClose();
                 }}
                 activeOpacity={0.7}
