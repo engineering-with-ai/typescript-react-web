@@ -5,3 +5,7 @@
 ![](https://img.shields.io/badge/24-gray?logo=nodedotjs)
 ![](https://img.shields.io/badge/18.0.0-gray?logo=react)
 ![](https://img.shields.io/badge/5.0.0-gray?logo=vite)
+
+## License
+
+MIT, except the fonts (Exo 2, Inter, JetBrains Mono, Space Grotesk): SIL Open Font License 1.1.
